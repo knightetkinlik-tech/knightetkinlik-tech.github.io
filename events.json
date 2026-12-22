@@ -1,0 +1,796 @@
+{
+ "version": 2,
+ "updated": "2026-12-22",
+ "note": "Saatler Türkiye saatiyle. days: 0=Pazartesi ... 6=Pazar. type: boss | reset | (boş = etkinlik). start/end: YYYY-MM-DD (isteğe bağlı). every: 2 = 2 haftada bir; anchor: etkinliğin yapıldığı bilinen bir tarih (YYYY-MM-DD).",
+ "games": {
+  "ko": {
+   "name": "Knight Online",
+   "servers": [
+    "yeni",
+    "usko",
+    "stko"
+   ]
+  },
+  "rise": {
+   "name": "Rise Online World",
+   "servers": [
+    "rise",
+    "rise_yeni"
+   ]
+  }
+ },
+ "serverInfo": {
+  "yeni": {
+   "label": "Yeni (70 cap)",
+   "name": "Yeni sunucu",
+   "note": "Atlas · Oracle · Luna · Carnac — JR, Bifrost, CSW, Krowaz kapalı"
+  },
+  "usko": {
+   "label": "USKO",
+   "name": "USKO",
+   "note": "Eski USKO sunucuları"
+  },
+  "stko": {
+   "label": "STKO",
+   "name": "STKO",
+   "note": "Steam sunucuları"
+  },
+  "rise": {
+   "label": "Mevcut sunucular",
+   "name": "Rise Online World",
+   "note": "Şu an açık olan sunucular"
+  },
+  "rise_yeni": {
+   "label": "Göktürk · Gordon",
+   "name": "Göktürk / Gordon",
+   "note": "Yeni sunucular 15 Ocak 2027 19:00’da açılıyor"
+  }
+ },
+ "servers": {
+  "yeni": [
+   {
+    "id": 1,
+    "name": "Border Defense War",
+    "times": [
+     "02:00",
+     "13:00",
+     "19:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 2,
+    "name": "Chaos",
+    "times": [
+     "00:00",
+     "12:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 4,
+    "name": "Forgotten Temple",
+    "times": [
+     "03:00",
+     "22:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 7,
+    "name": "Lunar War",
+    "times": [
+     "14:00",
+     "20:00"
+    ],
+    "days": [
+     0,
+     5
+    ]
+   },
+   {
+    "id": 9,
+    "name": "Ronark Land Blitz",
+    "times": [
+     "01:00",
+     "15:00",
+     "22:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 11,
+    "name": "Eslant Boss",
+    "times": [
+     "09:00",
+     "17:00",
+     "23:30"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "type": "boss"
+   }
+  ],
+  "usko": [
+   {
+    "id": 1,
+    "name": "Border Defense War",
+    "times": [
+     "02:00",
+     "13:00",
+     "19:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 2,
+    "name": "Chaos",
+    "times": [
+     "00:00",
+     "12:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 3,
+    "name": "Juraid Mountain",
+    "times": [
+     "07:40",
+     "22:40"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 4,
+    "name": "Forgotten Temple",
+    "times": [
+     "03:00",
+     "22:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 5,
+    "name": "Bifrost",
+    "times": [
+     "02:00",
+     "14:00",
+     "21:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 6,
+    "name": "Krowaz",
+    "times": [
+     "10:00",
+     "21:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 7,
+    "name": "Lunar War",
+    "times": [
+     "14:00",
+     "20:00"
+    ],
+    "days": [
+     0,
+     5
+    ]
+   },
+   {
+    "id": 8,
+    "name": "Castle Siege War",
+    "times": [
+     "20:30"
+    ],
+    "days": [
+     6
+    ]
+   },
+   {
+    "id": 10,
+    "name": "Felankor",
+    "times": [
+     "09:00",
+     "17:00",
+     "23:30"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "type": "boss"
+   },
+   {
+    "id": 11,
+    "name": "Eslant Boss",
+    "times": [
+     "09:00",
+     "17:00",
+     "23:30"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "type": "boss"
+   },
+   {
+    "id": 12,
+    "name": "Rift sıfırlanma",
+    "times": [
+     "18:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "type": "reset"
+   }
+  ],
+  "stko": [
+   {
+    "id": 1,
+    "name": "Border Defense War",
+    "times": [
+     "01:00",
+     "07:00",
+     "12:00",
+     "16:00",
+     "20:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 2,
+    "name": "Chaos",
+    "times": [
+     "10:00",
+     "14:00",
+     "22:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 3,
+    "name": "Juraid Mountain",
+    "times": [
+     "02:40",
+     "13:40"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 4,
+    "name": "Forgotten Temple",
+    "times": [
+     "08:00",
+     "23:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 5,
+    "name": "Bifrost",
+    "times": [
+     "00:00",
+     "10:00",
+     "17:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 6,
+    "name": "Krowaz",
+    "times": [
+     "06:00",
+     "19:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 7,
+    "name": "Lunar War",
+    "times": [
+     "04:00",
+     "11:00",
+     "21:00"
+    ],
+    "days": [
+     1,
+     6
+    ]
+   },
+   {
+    "id": 8,
+    "name": "Castle Siege War",
+    "times": [
+     "21:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 10,
+    "name": "Felankor",
+    "times": [
+     "09:00",
+     "17:00",
+     "23:30"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "type": "boss"
+   },
+   {
+    "id": 11,
+    "name": "Eslant Boss",
+    "times": [
+     "09:00",
+     "17:00",
+     "23:30"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "type": "boss"
+   },
+   {
+    "id": 12,
+    "name": "Rift sıfırlanma",
+    "times": [
+     "18:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "type": "reset"
+   }
+  ],
+  "rise": [
+   {
+    "id": 101,
+    "name": "Crystal Fortress War",
+    "times": [
+     "02:00",
+     "14:00",
+     "20:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 102,
+    "name": "Blood Valley",
+    "times": [
+     "22:00"
+    ],
+    "days": [
+     2,
+     4,
+     6
+    ]
+   },
+   {
+    "id": 103,
+    "name": "Mount Race",
+    "times": [
+     "03:00",
+     "10:00",
+     "15:00",
+     "18:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 104,
+    "name": "Lucky Draw Event",
+    "times": [
+     "01:00",
+     "14:00",
+     "19:00",
+     "21:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 105,
+    "name": "Castle Defence War",
+    "times": [
+     "21:30"
+    ],
+    "days": [
+     5
+    ],
+    "every": 2,
+    "anchor": "2026-12-26"
+   },
+   {
+    "id": 106,
+    "name": "Titan's Arena",
+    "times": [
+     "21:30"
+    ],
+    "days": [
+     5
+    ],
+    "every": 2,
+    "anchor": "2026-12-26"
+   },
+   {
+    "id": 107,
+    "name": "Inferno Temple",
+    "times": [
+     "08:00",
+     "20:30"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": 108,
+    "name": "Deathmatch",
+    "times": [
+     "03:00",
+     "11:00",
+     "17:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "rise_yeni": [
+   {
+    "id": 101,
+    "name": "Crystal Fortress War",
+    "times": [
+     "02:00",
+     "14:00",
+     "20:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "start": "2027-01-15"
+   },
+   {
+    "id": 102,
+    "name": "Blood Valley",
+    "times": [
+     "22:00"
+    ],
+    "days": [
+     2,
+     4,
+     6
+    ],
+    "start": "2027-01-15"
+   },
+   {
+    "id": 103,
+    "name": "Mount Race",
+    "times": [
+     "03:00",
+     "10:00",
+     "15:00",
+     "18:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "start": "2027-01-15"
+   },
+   {
+    "id": 104,
+    "name": "Lucky Draw Event",
+    "times": [
+     "01:00",
+     "14:00",
+     "19:00",
+     "21:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "start": "2027-01-15"
+   },
+   {
+    "id": 105,
+    "name": "Castle Defence War",
+    "times": [
+     "21:30"
+    ],
+    "days": [
+     5
+    ],
+    "every": 2,
+    "start": "2027-01-15",
+    "anchor": "2026-12-26"
+   },
+   {
+    "id": 106,
+    "name": "Titan's Arena",
+    "times": [
+     "21:30"
+    ],
+    "days": [
+     5
+    ],
+    "every": 2,
+    "start": "2027-01-15",
+    "anchor": "2026-12-26"
+   },
+   {
+    "id": 107,
+    "name": "Inferno Temple",
+    "times": [
+     "08:00",
+     "20:30"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "start": "2027-01-15"
+   },
+   {
+    "id": 108,
+    "name": "Deathmatch",
+    "times": [
+     "03:00",
+     "11:00",
+     "17:00"
+    ],
+    "days": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "start": "2027-01-15"
+   }
+  ]
+ }
+}
