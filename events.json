@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "updated": "2026-12-31",
   "note": "Saatler Türkiye saatiyle. days: 0=Pazartesi ... 6=Pazar. type: boss | reset | (boş = etkinlik). start/end: YYYY-MM-DD (isteğe bağlı). every: 2 = 2 haftada bir; anchor: etkinliğin yapıldığı bilinen bir tarih (YYYY-MM-DD).",
   "games": {
@@ -21,9 +21,12 @@
   },
   "serverInfo": {
     "yeni": {
-      "label": "Yeni (70 cap)",
-      "name": "Yeni sunucu",
-      "note": "Atlas · Oracle · Luna · Carnac — JR, Bifrost, CSW, Krowaz kapalı"
+      "label": "Atlas · Carnac · Luna · Oracle",
+      "labelEn": "Atlas · Carnac · Luna · Oracle",
+      "name": "Atlas / Carnac / Luna / Oracle",
+      "nameEn": "Atlas / Carnac / Luna / Oracle",
+      "note": "70 cap — JR, Bifrost, CSW, Krowaz kapalı",
+      "noteEn": "70 cap — JR, Bifrost, CSW, Krowaz closed"
     },
     "usko": {
       "label": "USKO",
@@ -36,9 +39,12 @@
       "note": "Steam sunucuları"
     },
     "rise": {
-      "label": "Mevcut sunucular",
-      "name": "Rise Online World",
-      "note": "Şu an açık olan sunucular"
+      "label": "Aarvad · Galantis",
+      "labelEn": "Aarvad · Galantis",
+      "name": "Aarvad / Galantis",
+      "nameEn": "Aarvad / Galantis",
+      "note": "Şu an açık olan sunucular",
+      "noteEn": "Servers open right now"
     },
     "rise_yeni": {
       "label": "Göktürk · Gordon",
